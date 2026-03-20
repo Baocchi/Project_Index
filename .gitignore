@@ -1,0 +1,15 @@
+*.exe
+*.obj
+*.ilk
+*.pdb
+*.idb
+*.ipdb
+*.iobj
+
+Debug/
+Release/
+x64/
+x86/
+.vs/
+
+decoder.exe
